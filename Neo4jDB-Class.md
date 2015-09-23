@@ -1,5 +1,27 @@
 Connector to Neo4j, with basic Neo4j REST API methods implementation.
 
+ - [propertyKeys()](#propertykeys)
+ - [labels()](#labels)
+ - [relationshipTypes()](#relationshiptypes)
+ - [version()](#version)
+ - [graph(cypher, [opts, callback])](#graphsettings-opts-callback)
+ - [queryOne(cypher, [opts])](#queryonecypher-opts)
+ - [querySync(cypher, [opts])](#querysynccypher-opts)
+ - [queryAsync(cypher, [opts, callback])](#queryasynccypher-opts-callback)
+ - [query(cypher, [opts, callback])](#querysettings-opts-callback)
+ - [cypher(cypher, [opts, callback])](#cyphercypher-opts-callback)
+ - [batch(tasks, [settings, callback])](#batchtasks-settings-callback)
+ - Neo4jTransaction [transaction([settings, opts])](#transactionsettings-opts)
+ - Neo4jNode [nodes([id, reactive])](#nodesid-reactive)
+ - [relationship.create(from, to, type, [properties])](#relationshipcreatefrom-to-type-properties)
+ - [relationship.get(id, [reactive])](#relationshipgetid-reactive)
+ - [constraint.create(label, keys, [type])](#constraintcreatelabel-keys-type)
+ - [constraint.drop(label, key, [type])](#constraintdroplabel-key-type)
+ - [constraint.get([label, key, type])](#constraintgetlabel-key-type)
+ - [index.create(label, keys)](#indexcreatelabel-keys)
+ - [index.get([label])](#indexgetlabel)
+ - [index.drop(label, key)](#indexdroplabel-key)
+
 ##### **`new Neo4jDB([url, credentials])`**
 *Connect to DB*
  - `url` {*String*} - URL to Neo4j like: `http://localhost:7474`, this package supports `https://` protocol. This argument is optional, you may put URL into environment variable `NEO4J_URL` or `GRAPHENEDB_URL`
