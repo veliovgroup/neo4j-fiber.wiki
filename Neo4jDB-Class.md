@@ -7,6 +7,7 @@ Connect to DB
  - `credentials.username` {*String*} - Username. Alias: `user`
  - `credentials.password` {*String*} - Password. Alias: `pass`
  - *Returns* {*Neo4jDB*}
+
 ```coffeescrpt
 db = new Neo4jDB 'http://localhost:7474', {username: 'neo4j', password: '1234'}
 ```
@@ -14,6 +15,7 @@ db = new Neo4jDB 'http://localhost:7474', {username: 'neo4j', password: '1234'}
 ##### `propertyKeys()`
 List all property keys ever used in the database
  - *Returns* {*[String]*}
+
 ```coffeescript
 db.propertyKeys()
 ```
