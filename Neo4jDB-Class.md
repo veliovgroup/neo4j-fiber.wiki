@@ -12,7 +12,7 @@ Connector to Neo4j, with basic Neo4j REST API methods implementation.
  - [cypher(cypher, [opts, callback])](#cyphercypher-opts-callback)
  - [batch(tasks, [settings, callback])](#batchtasks-settings-callback)
  - Neo4jTransaction [transaction([settings, opts])](#transactionsettings-opts)
- - Neo4jNode [nodes([id, reactive])](#nodesid-reactive)
+ - [Neo4jNode](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class) [nodes([id, reactive])](#nodesid-reactive)
  - [relationship.create(from, to, type, [properties])](#relationshipcreatefrom-to-type-properties)
  - [relationship.get(id, [reactive])](#relationshipgetid-reactive)
  - [constraint.create(label, keys, [type])](#constraintcreatelabel-keys-type)
@@ -222,7 +222,7 @@ db.transaction(["CREATE (n:Person)", "MATCH (n:Person) SET n.id = {id} RETURN n"
 
  - `id` {*Number* | *Object*}  - [Optional], see description above
  - `reactive` {*Boolean*}  - if passed as `true` - data of node will be updated before returning
- - Returns: {*Neo4jNode*} - Neo4jNode instance
+ - Returns: {*[Neo4jNode](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class)*} - [Neo4jNode](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class) instance
 ```coffee
 db.nodes().get()
 db.nodes({prop: 'value'}).get()
@@ -234,8 +234,8 @@ db.nodes(123).get()
 ##### `relationship.create(from, to, type, [properties])`
 *Create relationship between two nodes. Read [reference](http://neo4j.com/docs/2.2.5/rest-api-relationships.html#rest-api-create-a-relationship-with-properties) for more info.*
 
- - `from` {*Number* | *Neo4jNode*} - id or instance of node
- - `to` {*Number* | *Neo4jNode*} - id or instance of node
+ - `from` {*Number* | *[Neo4jNode](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class)*} - id or instance of node
+ - `to` {*Number* | *[Neo4jNode](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class)*} - id or instance of node
  - `type` {*String*} - Type (label) of relationship
  - `properties` {*Object*} - Relationship's properties
  - `properties._reactive` {*Boolean*} - Set `Neo4jRelationship` instance to reactive mode
