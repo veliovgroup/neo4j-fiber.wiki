@@ -5,15 +5,17 @@ Connector to Neo4j, with basic Neo4j REST API methods implementation.
  - `credentials` {*Object*} - This argument is optional, you may omit it if your Neo4j has no authentication.
  - `credentials.username` {*String*} - Username. Alias: `user`
  - `credentials.password` {*String*} - Password. Alias: `pass`
- - *Returns* {*Neo4jDB*}
-
+ - Returns: {*Neo4jDB*}
 ```coffee
 db = new Neo4jDB 'http://localhost:7474', {username: 'neo4j', password: '1234'}
 ```
 
-**`propertyKeys()`** - List all property keys ever used in the database
- - *Returns* {*[String]*}
 
+***
+
+
+**`propertyKeys()`** - List all property keys ever used in the database
+ - Returns: {*[String]*}
 ```coffee
 db.propertyKeys()
 ```
