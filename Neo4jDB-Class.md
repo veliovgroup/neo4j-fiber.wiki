@@ -8,7 +8,7 @@ Connect to DB
  - `credentials.password` {*String*} - Password. Alias: `pass`
  - *Returns* {*Neo4jDB*}
 
-```coffeescrpt
+```js
 db = new Neo4jDB 'http://localhost:7474', {username: 'neo4j', password: '1234'}
 ```
 
