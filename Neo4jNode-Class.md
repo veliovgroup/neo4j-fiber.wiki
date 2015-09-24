@@ -1,6 +1,6 @@
-*Represents Node, Labels, Degree and Properties API(s).*
-*Most basic way to work with nodes.*
+#### *Represents Node, Labels, Degree and Properties API(s)*
 
+*Most basic way to work with nodes.*
 *This class is event-driven and most of methods is chainable (every which returns `Neo4jNode`).*
 
 
@@ -73,8 +73,8 @@ n.degree 'out'
  - `to` {*Number* | *Neo4jNode*} - Node's id or `Neo4jNode` instance
  - `type` {*String*} - Type (label) of relationship
  - `properties` {*Object*} - Relationship's properties
- - `properties._reactive` {*Boolean*} - Set `Neo4jRelationship` instance to reactive mode
- - Returns: {*Neo4jRelationship*}
+ - `properties._reactive` {*Boolean*} - Set [`Neo4jRelationship`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jRelationship-Class) instance to reactive mode
+ - Returns: {*[Neo4jRelationship](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jRelationship-Class)*}
 ```coffee
 n1 = db.nodes()
 n2 = db.nodes()
@@ -89,8 +89,8 @@ r2 = n2.to n1, "LIKES", {prop: 'value'}
  - `from` {*Number* | *Neo4jNode*} - Node's id or `Neo4jNode` instance
  - `type` {*String*} - Type (label) of relationship
  - `properties` {*Object*} - Relationship's properties
- - `properties._reactive` {*Boolean*} - Set `Neo4jRelationship` instance to reactive mode
- - Returns: {*Neo4jRelationship*}
+ - `properties._reactive` {*Boolean*} - Set [`Neo4jRelationship`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jRelationship-Class) instance to reactive mode
+ - Returns: {*[Neo4jRelationship](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jRelationship-Class)*}
 ```coffee
 n1 = db.nodes()
 n2 = db.nodes()
@@ -156,7 +156,7 @@ n1.path(n30, "TRANSFER", {cost_property: 'distance', algorithm: 'dijkstra'})[0]
 *Get all node's relationships. Read [reference](http://neo4j.com/docs/2.2.5/rest-api-relationships.html#rest-api-get-typed-relationships) for more info.*
  - `direction` {*String*} - Direction of relationships to count, one of: `all`, `out` or `in`. Default is `all`
  - `types` {*[String]*} - Array of types (labels) of relationship
- - Returns: {*Neo4jCursor*}
+ - Returns: {*[Neo4jCursor](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jCursor-Class)*}
 ```coffee
 n = db.nodes(123) # Assuming this node has one or more relationships
 n.relationships()
