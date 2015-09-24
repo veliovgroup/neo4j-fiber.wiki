@@ -1,4 +1,4 @@
-*Implementation of cursor for Neo4j results*
+#### *Implementation of cursor for Neo4j results*
 
 ##### `fetch()`
 *Returns array of fetched rows. If query was passed with `reactive` option - data will be updated each event loop.*
