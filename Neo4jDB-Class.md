@@ -12,7 +12,7 @@ Connector to Neo4j, with basic Neo4j REST API methods implementation.
  - [cypher(cypher, [opts, callback])](#cyphercypher-opts-callback)
  - [batch(tasks, [settings, callback])](#batchtasks-settings-callback)
  - Neo4jTransaction [transaction([settings, opts])](#transactionsettings-opts)
- - `[Neo4jNode](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class)` [nodes([id, reactive])](#nodesid-reactive)
+ - [`Neo4jNode`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class) [nodes([id, reactive])](#nodesid-reactive)
  - [relationship.create(from, to, type, [properties])](#relationshipcreatefrom-to-type-properties)
  - [relationship.get(id, [reactive])](#relationshipgetid-reactive)
  - [constraint.create(label, keys, [type])](#constraintcreatelabel-keys-type)
