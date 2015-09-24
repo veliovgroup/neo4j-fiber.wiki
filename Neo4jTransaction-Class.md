@@ -6,6 +6,8 @@
 #### Initiate Transaction via:
  - [`db.transaction([settings, opts])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#transactionsettings-opts)
 
+---
+
 ##### `commit(cypher, [opts, callback])`
 *Commit Neo4j Transaction. Read [reference](http://neo4j.com/docs/2.2.5/rest-api-transactional.html#rest-api-commit-an-open-transaction) for more info.*
  - `settings` {*Function* | *Object* | *String* | *[String]*} - Cypher query as String or Array of Cypher queries or object of settings
