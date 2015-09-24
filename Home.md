@@ -11,7 +11,7 @@
  - [`cypher(cypher, [opts, callback])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#cyphercypher-opts-callback)
  - [`batch(tasks, [settings, callback])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#batchtasks-settings-callback)
  - `Neo4jTransaction` [`transaction([settings, opts])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#transactionsettings-opts)
- - `Neo4jNode` [nodes([id, reactive])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#nodesid-reactive)
+ - `Neo4jNode` [`nodes([id, reactive])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#nodesid-reactive)
  - `Neo4jRelationship` [`relationship.create(from, to, type, [properties])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#relationshipcreatefrom-to-type-properties)
  - `Neo4jRelationship` [`relationship.get(id, [reactive])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#relationshipgetid-reactive)
  - [`constraint.create(label, keys, [type])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#constraintcreatelabel-keys-type)
