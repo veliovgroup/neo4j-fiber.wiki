@@ -3,6 +3,15 @@
 *This class is event-driven and most of methods is chainable (every which returns `Neo4jTransaction`).*
 *Every Transaction have to be finished by calling `.commit()` or `.rollback()` method.*
 
+ - [`commit([cypher, opts, callback])`](#commitsettings-opts-callback)
+ - [`execute(cypher, [opts])`](#executesettings-opts)
+ - [`rollback()`](#rollback)
+ - [`resetTimeout()`](#resettimeout)
+ - [`current()`](#current)
+ - [`last()`](#last)
+
+---
+
 #### Initiate Transaction via:
  - [`db.transaction([settings, opts])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#transactionsettings-opts)
 
