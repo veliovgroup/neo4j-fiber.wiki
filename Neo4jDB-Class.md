@@ -1,26 +1,26 @@
-Connector to Neo4j, with basic Neo4j REST API methods implementation.
+#### *Connector to Neo4j, with basic Neo4j REST API methods implementation*
 
- - [propertyKeys()](#propertykeys)
- - [labels()](#labels)
- - [relationshipTypes()](#relationshiptypes)
- - [version()](#version)
- - [graph(cypher, [opts, callback])](#graphsettings-opts-callback)
- - [queryOne(cypher, [opts])](#queryonecypher-opts)
- - [querySync(cypher, [opts])](#querysynccypher-opts)
- - [queryAsync(cypher, [opts, callback])](#queryasynccypher-opts-callback)
- - [query(cypher, [opts, callback])](#querysettings-opts-callback)
- - [cypher(cypher, [opts, callback])](#cyphercypher-opts-callback)
- - [batch(tasks, [settings, callback])](#batchtasks-settings-callback)
- - Neo4jTransaction [transaction([settings, opts])](#transactionsettings-opts)
- - [`Neo4jNode`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class) [nodes([id, reactive])](#nodesid-reactive)
- - [relationship.create(from, to, type, [properties])](#relationshipcreatefrom-to-type-properties)
- - [relationship.get(id, [reactive])](#relationshipgetid-reactive)
- - [constraint.create(label, keys, [type])](#constraintcreatelabel-keys-type)
- - [constraint.drop(label, key, [type])](#constraintdroplabel-key-type)
- - [constraint.get([label, key, type])](#constraintgetlabel-key-type)
- - [index.create(label, keys)](#indexcreatelabel-keys)
- - [index.get([label])](#indexgetlabel)
- - [index.drop(label, key)](#indexdroplabel-key)
+ - [`propertyKeys()`](#propertykeys)
+ - [`labels()`](#labels)
+ - [`relationshipTypes()`](#relationshiptypes)
+ - [`version()`](#version)
+ - [`graph(cypher, [opts, callback])`](#graphsettings-opts-callback)
+ - [`queryOne(cypher, [opts])`](#queryonecypher-opts)
+ - [`querySync(cypher, [opts])`](#querysynccypher-opts)
+ - [`queryAsync(cypher, [opts, callback])`](#queryasynccypher-opts-callback)
+ - [`query(cypher, [opts, callback])`](#querysettings-opts-callback)
+ - [`cypher(cypher, [opts, callback])`](#cyphercypher-opts-callback)
+ - [`batch(tasks, [settings, callback])`](#batchtasks-settings-callback)
+ - [`Neo4jTransaction`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jTransaction-Class) [`transaction([settings, opts])`](#transactionsettings-opts)
+ - [`Neo4jNode`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class) [`nodes([id, reactive])`](#nodesid-reactive)
+ - [`Neo4jRelationship`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jRelationship-Class) [`relationship.create(from, to, type, [properties])`](#relationshipcreatefrom-to-type-properties)
+ - [`Neo4jRelationship`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jRelationship-Class) [`relationship.get(id, [reactive])`](#relationshipgetid-reactive)
+ - [`constraint.create(label, keys, [type])`](#constraintcreatelabel-keys-type)
+ - [`constraint.drop(label, key, [type])`](#constraintdroplabel-key-type)
+ - [`constraint.get([label, key, type])`](#constraintgetlabel-key-type)
+ - [`index.create(label, keys)`](#indexcreatelabel-keys)
+ - [`index.get([label])`](#indexgetlabel)
+ - [`index.drop(label, key)`](#indexdroplabel-key)
 
 ##### **`new Neo4jDB([url, credentials])`**
 *Connect to DB*
@@ -77,11 +77,11 @@ db.version()
  - `settings` {*Object* | String} - Cypher query as String or object of settings
  - `settings.cypher` {*String*} - Cypher query, alias: `settings.query`
  - `settings.opts` {*Object*} - Map of cypher query parameters, aliases: `settings.parameters`, `settings.params`
- - `settings.reactive` {*Boolean*} - Reactive nodes updates while retrieve data from `Neo4jCursor`. Default: `false`. Alias: `settings.reactiveNodes`
+ - `settings.reactive` {*Boolean*} - Reactive nodes updates while retrieve data from [`Neo4jCursor`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jCursor-Class). Default: `false`. Alias: `settings.reactiveNodes`
  - `settings.callback` {*Function*} - Callback function. If passed, the method runs asynchronously. Alias: `settings.cb`
  - `opts` {*Object*} - Map of cypher query parameters
  - `callback` {*Function*} - Callback function. If passed, the method runs asynchronously
- - Returns: {*Neo4jCursor*}
+ - Returns: {*[Neo4jCursor](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jCursor-Class)*}
 ```coffee
 db.graph("MATCH ()-[r]-() RETURN DISTINCT r").fetch()
 db.graph("MATCH ()-[r {props}]-() RETURN DISTINCT r", {props: p1: 'v1', p2: 'v2'}).fetch()
@@ -107,7 +107,7 @@ db.queryOne("MATCH (n) LIMIT 1 RETURN n").n
 
  - `cypher` {*String*} - Cypher query as String
  - `opts` {*Object*} - Map of cypher query parameters
- - Returns: {*Neo4jCursor*}
+ - Returns: {*[Neo4jCursor](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jCursor-Class)*}
 ```coffee
 db.querySync("MATCH (n) WHERE id(n) = {id} RETURN n", {id}).fetch()
 ```
@@ -120,7 +120,7 @@ db.querySync("MATCH (n) WHERE id(n) = {id} RETURN n", {id}).fetch()
  - `cypher` {*String*} - Cypher query as String
  - `opts` {*Object*} - Map of cypher query parameters
  - `callback` {*Function*} - Callback function with `error` and `cursor` arguments
- - Returns: {*Neo4jCursor*}
+ - Returns: {*[Neo4jCursor](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jCursor-Class)*}
 ```coffee
 db.queryAsync "MATCH (n) WHERE id(n) = {id} RETURN n", {id}, (error, cursor) -> cursor.fetch()
 ```
@@ -133,11 +133,11 @@ db.queryAsync "MATCH (n) WHERE id(n) = {id} RETURN n", {id}, (error, cursor) -> 
  - `settings` {*Object* | String} - Cypher query as String or object of settings
  - `settings.cypher` {*String*} - Cypher query, alias: `settings.query`
  - `settings.opts` {*Object*} - Map of cypher query parameters, aliases: `settings.parameters`, `settings.params`
- - `settings.reactive` {*Boolean*} - Reactive nodes updates when retrieve data from `Neo4jCursor`. Default: `false`. Alias: `settings.reactiveNodes`
+ - `settings.reactive` {*Boolean*} - Reactive nodes updates when retrieve data from [`Neo4jCursor`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jCursor-Class). Default: `false`. Alias: `settings.reactiveNodes`
  - `settings.callback` {*Function*} - Callback function. If passed, the method runs asynchronously. Alias: `settings.cb`
  - `opts` {*Object*} - Map of cypher query parameters
  - `callback` {*Function*} - Callback function. If passed, the method runs asynchronously
- - Returns: {*Neo4jCursor*}
+ - Returns: {*[Neo4jCursor](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jCursor-Class)*}
 ```coffee
 db.query("MATCH (n) RETURN n").fetch()
 db.query("MATCH (n) WHERE id(n) = {id} RETURN n", {id},).fetch()
@@ -152,11 +152,11 @@ db.query "MATCH (n) RETURN n", (error, cursor) -> cursor.fetch()
  - `settings` {*Object* | String} - Cypher query as String or object of settings
  - `settings.cypher` {*String*} - Cypher query, alias: `settings.query`
  - `settings.opts` {*Object*} - Map of cypher query parameters, aliases: `settings.parameters`, `settings.params`
- - `settings.reactive` {*Boolean*} - Reactive nodes updates while retrieve data from `Neo4jCursor`. Default: `false`. Alias: `settings.reactiveNodes`
+ - `settings.reactive` {*Boolean*} - Reactive nodes updates while retrieve data from [`Neo4jCursor`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jCursor-Class). Default: `false`. Alias: `settings.reactiveNodes`
  - `settings.callback` {*Function*} - Callback function. If passed, the method runs asynchronously. Alias: `settings.cb`
  - `opts` {*Object*} - Map of cypher query parameters
  - `callback` {*Function*} - Callback function. If passed, the method runs asynchronously
- - Returns: {*Neo4jCursor*}
+ - Returns: {*[Neo4jCursor](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jCursor-Class)*}
 ```coffee
 db.cypher("MATCH (n) RETURN n").fetch()
 db.cypher("MATCH (n) WHERE id(n) = {id} RETURN n", {id},).fetch()
@@ -174,8 +174,8 @@ db.cypher "MATCH (n) RETURN n", (error, cursor) -> cursor.fetch()
  - `tasks.$.body` {*mix*} - [Optional] JSONable object which will be sent as data to task
  - `settings` {*Object*}
  - `settings.reactive` {*Boolean*} - if `true` and if `plain` is true data of node(s) will be updated before returning
- - `settings.plain` {*Boolean*} - if `true`, results will be returned as simple objects instead of Neo4jCursor
- - Returns: {*[Object]*} - Array of `Neo4jCursor`s or array of Object if `plain` is `true`
+ - `settings.plain` {*Boolean*} - if `true`, results will be returned as simple objects instead of [`Neo4jCursor`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jCursor-Class)
+ - Returns: {*[Object]*} - Array of [`Neo4jCursor`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jCursor-Class)s or array of Objects if `plain` is `true`
 ```coffee
 cursors = db.batch [
   method: "POST"
@@ -201,15 +201,15 @@ for cursor in cursors
 ---
 
 ##### `transaction([settings, opts])`
-*Open Neo4j Transaction. All methods on `Neo4jTransaction` instance is chainable. Read [reference](http://neo4j.com/docs/2.2.5/rest-api-transactional.html#rest-api-begin-a-transaction) for more info.*
+*Open Neo4j Transaction. All methods on [`Neo4jTransaction`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jTransaction-Class) instance is chainable. Read [reference](http://neo4j.com/docs/2.2.5/rest-api-transactional.html#rest-api-begin-a-transaction) for more info.*
 
  - `settings` {*Function* | *Object* | *String* | *[String]*} - [Optional] Cypher query as String or Array of Cypher queries or object of settings
  - `settings.cypher` {*String* | *[String]*} - Cypher query(ies), alias: `settings.query`
  - `settings.opts` {*Object*} - Map of cypher query(ies) parameters, aliases: `settings.parameters`, `settings.params`
  - `settings.resultDataContents` {*[String]*} - Array of contents to return from Neo4j, like: `REST`, `row` or `graph`. Default: `['REST']`
- - `settings.reactive` {*Boolean*} - Reactive nodes updates when retrieve data from `Neo4jCursor`. Default: `false`. Alias: `settings.reactiveNodes`
+ - `settings.reactive` {*Boolean*} - Reactive nodes updates when retrieve data from [`Neo4jCursor`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jCursor-Class). Default: `false`. Alias: `settings.reactiveNodes`
  - `opts` {*Object*} - [Optional] Map of cypher query(ies) parameters
- - Returns: {*Neo4jTransaction*} - Neo4jTransaction instance
+ - Returns: {*Neo4jTransaction*} - [`Neo4jTransaction`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jTransaction-Class) instance
 ```coffee
 db.transaction("MATCH (n) RETURN n").commit()
 db.transaction(["CREATE (n:Person)", "MATCH (n:Person) SET n.id = {id} RETURN n"], {id}).commit()[1].fetch()
@@ -222,7 +222,7 @@ db.transaction(["CREATE (n:Person)", "MATCH (n:Person) SET n.id = {id} RETURN n"
 
  - `id` {*Number* | *Object*}  - [Optional], see description above
  - `reactive` {*Boolean*}  - if passed as `true` - data of node will be updated before returning
- - Returns: {*[Neo4jNode](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class)*} - [Neo4jNode](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class) instance
+ - Returns: {*Neo4jNode*} - [Neo4jNode](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class) instance
 ```coffee
 db.nodes().get()
 db.nodes({prop: 'value'}).get()
@@ -238,8 +238,8 @@ db.nodes(123).get()
  - `to` {*Number* | *[Neo4jNode](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class)*} - id or instance of node
  - `type` {*String*} - Type (label) of relationship
  - `properties` {*Object*} - Relationship's properties
- - `properties._reactive` {*Boolean*} - Set `Neo4jRelationship` instance to reactive mode
- - Returns: {*Neo4jRelationship*}
+ - `properties._reactive` {*Boolean*} - Set [`Neo4jRelationship`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jRelationship-Class) instance to reactive mode
+ - Returns: {*[Neo4jRelationship](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jRelationship-Class)*}
 ```coffee
 db.relationship.create(123, 124, "KNOWS").get()
 n1 = db.nodes()
@@ -254,8 +254,8 @@ db.relationship.create(123, 124, "KNOWS", {prop: 'value', _reactive: true}).get(
 *Get relationship object, by id. Read [reference](http://neo4j.com/docs/2.2.5/rest-api-relationships.html#rest-api-get-relationship-by-id) for more info.*
 
  - `id` {*Number*} - Relationship's id
- - `reactive` {*Boolean*} - Set `Neo4jRelationship` instance to reactive mode
- - Returns: {*Neo4jRelationship*}
+ - `reactive` {*Boolean*} - Set [`Neo4jRelationship`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jRelationship-Class) instance to reactive mode
+ - Returns: {*[Neo4jRelationship](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jRelationship-Class)*}
 ```coffee
 r = db.relationship.get 56
 r.property 'key', 'value'
