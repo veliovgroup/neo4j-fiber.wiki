@@ -4,10 +4,13 @@
 
 *This class is event-driven and and most of methods is chainable (every which returns `Neo4jRelationship`).*
 
-##### [`db.relationship.create(from, to, type, [properties])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#relationshipcreatefrom-to-type-properties)
-##### [`db.relationship.get(id, [reactive])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#relationshipgetid-reactive)
-##### [`node.to(to, type, [properties])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class#toto-type-properties)
-##### [`node.from(from, type, [properties])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class#fromfrom-type-properties)
+#### Create relationship(s) via:
+ - [`db.relationship.create(from, to, type, [properties])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#relationshipcreatefrom-to-type-properties)
+ - [`db.relationship.get(id, [reactive])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#relationshipgetid-reactive)
+ - [`node.to(to, type, [properties])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class#toto-type-properties)
+ - [`node.from(from, type, [properties])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class#fromfrom-type-properties)
+
+---
 
 ##### `get()`
 *Get relationship data. Read [reference](http://neo4j.com/docs/2.2.5/rest-api-relationships.html#rest-api-get-relationship-by-id) for more info.*
