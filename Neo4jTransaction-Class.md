@@ -8,9 +8,9 @@
 
 ---
 
-##### `commit(cypher, [opts, callback])`
+##### `commit(settings, [opts, callback])`
 *Commit Neo4j Transaction. Read [reference](http://neo4j.com/docs/2.2.5/rest-api-transactional.html#rest-api-commit-an-open-transaction) for more info.*
- - `settings` {*Function* | *Object* | *String* | *[String]*} - Cypher query as String or Array of Cypher queries or object of settings
+ - `settings` {*Function* | *Object* | *String* | *[String]*} - Cypher query as String or Array of Cypher queries, object of settings or `callback` function. If `callback` function is passed, the method runs asynchronously.
  - `settings.cypher` {*String* | [String]} - Cypher query(ies), alias: `settings.query`
  - `settings.opts` {*Object*} - Map of cypher query(ies) parameters, aliases: `settings.parameters`, `settings.params`
  - `settings.resultDataContents` {*[String]*} - Array of contents to return from Neo4j, like: 'REST', 'row', 'graph'. Default: `['REST']`
@@ -29,9 +29,9 @@ db.transaction().commit ["CREATE (n {data})", "MATCH (n) WHERE n.uuid = {data.uu
 
 ---
 
-##### `execute(cypher, [opts])`
+##### `execute(settings, [opts])`
 *Execute statement in open Neo4j Transaction. Read [reference](http://neo4j.com/docs/2.2.5/rest-api-transactional.html#rest-api-execute-statements-in-an-open-transaction) for more info.*
- - `settings` {*Function* | *Object* | *String* | *[String]*} - Cypher query as String or Array of Cypher queries or object of settings
+ - `settings` {*Object* | *String* | *[String]*} - Cypher query as String or Array of Cypher queries or object of settings
  - `settings.cypher` {*String* | [String]} - Cypher query(ies), alias: `settings.query`
  - `settings.opts` {*Object*} - Map of cypher query(ies) parameters, aliases: `settings.parameters`, `settings.params`
  - `settings.resultDataContents` {*[String]*} - Array of contents to return from Neo4j, like: 'REST', 'row', 'graph'. Default: `['REST']`
