@@ -8,7 +8,7 @@
 
 ---
 
-##### `commit(settings, [opts, callback])`
+##### `commit([settings, opts, callback])`
 *Commit Neo4j Transaction. Read [reference](http://neo4j.com/docs/2.2.5/rest-api-transactional.html#rest-api-commit-an-open-transaction) for more info.*
  - `settings` {*Function* | *Object* | *String* | *[String]*} - Cypher query as String or Array of Cypher queries, object of settings or `callback` function. If `callback` function is passed, the method runs asynchronously.
  - `settings.cypher` {*String* | [String]} - Cypher query(ies), alias: `settings.query`
