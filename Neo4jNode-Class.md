@@ -3,8 +3,30 @@
 *Most basic way to work with nodes.*
 *This class is event-driven and most of methods is chainable (every which returns `Neo4jNode`).*
 
+ - [`get()`](#get)
+ - [`delete()`](#delete)
+ - [`update([force])`](#updateforce)
+ - [`degree([direction, types])`](#degreedirection-types)
+ - [`to(to, type, [properties])`](#toto-type-properties)
+ - [`from(from, type, [properties])`](#fromfrom-type-properties)
+ - [`path(to, type, [settings])`](#pathto-type-settings)
+ - [`relationships([direction, types, reactive])`](#relationshipsdirection-types-reactive)
+ - [`property(name, [value])`](#propertyname-value)
+ - [`properties.get([name])`](#propertiesgetname)
+ - [`properties.set(name, [value])`](#propertiessetname-value)
+ - [`properties.delete([names])`](#propertiesdeletenames)
+ - [`properties.update(nameValue)`](#propertiesupdatenamevalue)
+ - [`label([labels])`](#labellabels)
+ - [`labels.set(labels)`](#labelssetlabels)
+ - [`labels.replace(labels)`](#labelsreplacelabels)
+ - [`labels.delete(labels)`](#labelsdeletelabels)
+ - [`index.create(label, key, [type])`](#indexcreatelabel-key-type)
+ - [`index.get(label, key, [type])`](#indexgetlabel-key-type)
+ - [`index.drop(label, key, [type])`](#indexdroplabel-key-type)
 
-##### `db.nodes([id, reactive])`
+---
+
+##### [`db.nodes([id, reactive])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#nodesid-reactive)
 *Create or get node object.*
  - If no arguments is passed, then new node will be created.
  - If first argument is number, then node will be fetched from Neo4j
@@ -107,8 +129,8 @@ r2 = n1.from n2, "LIKES", {prop: 'value'}
  - `settings` {*Object*} - [OPTIONAL] Object of Graph Algorithm settings
  - `settings.max_depth` {*Number*} - The maximum depth as an integer for the algorithms, default is `3`
  - `settings.algorithm` {*String*} - One of the algorithms: `shortestPath`, `allSimplePaths`, `allPaths` or `dijkstra`. Default is `shortestPath`
- - `settings.cost_property` {*String*} - [for `dijkstra` algorithm only] name of relationship property
- - `settings.default_cost` {*Number*} - [REQUIRED for `dijkstra` algorithm if `cost_property` is not defined]
+ - `settings.` {*String*} - [for `dijkstra` algorithm only] name of relationship property
+ - `settings.default_costcost_property` {*Number*} - [REQUIRED for `dijkstra` algorithm if `cost_property` is not defined]
  - `settings.relationships` {*Object*}
  - `settings.relationships.direction` {*String*} - One of `out` or `in`, default is `out`
  - Returns: {*[Object]*} - Array of results
