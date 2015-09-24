@@ -1,8 +1,9 @@
-*Represents Relationship API(s). For more info read [reference](http://neo4j.com/docs/2.2.5/rest-api-relationships.html)*
-*Most basic way to work with relationships*
-*Might be reactive data source, if `_isReactive` passed as `true` - data of relationship will be updated before returning*
+#### *Represents Relationship API(s). For more info read [reference](http://neo4j.com/docs/2.2.5/rest-api-relationships.html)*
 
-*This class is event-driven and and most of methods is chainable (every which returns `Neo4jRelationship`).*
+*Most basic way to work with relationships.*
+*Might be reactive data source, if `_isReactive` passed as `true` - data of relationship will be updated before returning.*
+
+*This class is event-driven and most of methods is chainable (every which returns `Neo4jRelationship`).*
 
 #### Create relationship(s) via:
  - [`db.relationship.create(from, to, type, [properties])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#relationshipcreatefrom-to-type-properties)
