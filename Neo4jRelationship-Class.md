@@ -5,6 +5,19 @@
 
 *This class is event-driven and most of methods is chainable (every which returns `Neo4jRelationship`).*
 
+ - [`get()`](#get)
+ - [`delete()`](#delete)
+ - [`property(name, [value])`](#propertyname-value)
+ - [`properties.get([name])`](#propertiesgetname)
+ - [`properties.set(name, [value])`](#propertiessetname-value)
+ - [`properties.delete([names])`](#propertiesdeletenames)
+ - [`properties.update(nameValue)`](#propertiesupdatenamevalue)
+ - [`index.create(label, key, [type])`](#indexcreatelabel-key-type)
+ - [`index.get(label, key, [type])`](#indexgetlabel-key-type)
+ - [`index.drop(label, key, [type])`](#indexdroplabel-key-type)
+
+---
+
 #### Create relationship(s) via:
  - [`db.relationship.create(from, to, type, [properties])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#relationshipcreatefrom-to-type-properties)
  - [`db.relationship.get(id, [reactive])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#relationshipgetid-reactive)
