@@ -22,6 +22,8 @@
  - [`index.get([label])`](#indexgetlabel)
  - [`index.drop(label, key)`](#indexdroplabel-key)
 
+-----
+
 ##### **`new Neo4jDB([url, credentials])`**
 *Connect to DB*
  - `url` {*String*} - URL to Neo4j like: `http://localhost:7474`, this package supports `https://` protocol. This argument is optional, you may put URL into environment variable `NEO4J_URL` or `GRAPHENEDB_URL`
