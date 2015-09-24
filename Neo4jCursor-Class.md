@@ -42,13 +42,13 @@ db.query("MATCH n RETURN n").previous()
 
 ##### `each(callback)`
 *Iterates thought Neo4j query results. And returns data as data instance(s). This function will move cursor to latest item.*
- - `callback` {*Function*} - Callback function, with `node` (as `Neo4jData`, [`Neo4jRelationship`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jRelationship-Class) or [`Neo4jNode`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class) instance(s)), `num`, `cursor` arguments
+ - `callback` {*Function*} - Callback function, with `data` (as `Neo4jData`, [`Neo4jRelationship`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jRelationship-Class) or [`Neo4jNode`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class) instance(s)), `num`, `cursor` arguments
  - Returns: {*undefined*}
 ```coffee
-db.query("MATCH n RETURN n").each (row) ->
-  row.n.property updatedAt: +new Date
-  row.n.get()
-  row.n.delete()
+db.query("MATCH n RETURN n").each (data, i, cursor) ->
+  data.n.property updatedAt: +new Date
+  data.n.get()
+  data.n.delete()
 ```
 ---
 
@@ -57,6 +57,6 @@ db.query("MATCH n RETURN n").each (row) ->
  - `callback` {*Function*} - Callback function, with `data` (plain object), `num`, `cursor` arguments
  - Returns: {*undefined*}
 ```coffee
-db.query("MATCH n RETURN n").forEach (row) ->
-  row.n
+db.query("MATCH n RETURN n").forEach (data, i, cursor) ->
+  data.n
 ```
