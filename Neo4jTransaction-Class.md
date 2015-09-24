@@ -1,6 +1,6 @@
-*Implementation of Transactional Cypher HTTP endpoint. For more info read [reference](http://neo4j.com/docs/2.2.5/rest-api-transactional.html)*
-*This class is event-driven and most of methods is chainable (every which returns `Neo4jTransaction`).*
+#### *Implementation of Transactional Cypher HTTP endpoint. For more info read [reference](http://neo4j.com/docs/2.2.5/rest-api-transactional.html)*
 
+*This class is event-driven and most of methods is chainable (every which returns `Neo4jTransaction`).*
 *Every Transaction have to be finished by calling `.commit()` or `.rollback()` method.*
 
 #### Initiate Transaction via:
@@ -14,11 +14,11 @@
  - `settings.cypher` {*String* | [String]} - Cypher query(ies), alias: `settings.query`
  - `settings.opts` {*Object*} - Map of cypher query(ies) parameters, aliases: `settings.parameters`, `settings.params`
  - `settings.resultDataContents` {*[String]*} - Array of contents to return from Neo4j, like: 'REST', 'row', 'graph'. Default: `['REST']`
- - `settings.reactive` {*Boolean*} - Reactive nodes updates on Neo4jCursor.fetch(). Default: `false`. Alias: `settings.reactiveNodes`
+ - `settings.reactive` {*Boolean*} - Reactive nodes will be updated before returning from [`Neo4jCursor`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jCursor-Class). Default: `false`. Alias: `settings.reactiveNodes`
  - `settings.callback` {*Function*} - Callback function. If passed, the method runs asynchronously. Alias: `settings.cb`
  - `opts` {*Object*} - Map of cypher query(ies) parameters
  - `callback` {*Function*} - Callback function. If passed, the method runs asynchronously.
- - Returns {*[Neo4jCursor]*} - Array of Neo4jCursor(s), or empty array if no nodes was returned during Transaction
+ - Returns {*[Neo4jCursor]*} - Array of [`Neo4jCursor`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jCursor-Class)(s), or empty array if no nodes was returned during Transaction
 ```coffee
 db.transaction().commit()
 db.transaction().commit (error, cursors) -> # Do something with cursors
@@ -35,7 +35,7 @@ db.transaction().commit ["CREATE (n {data})", "MATCH (n) WHERE n.uuid = {data.uu
  - `settings.cypher` {*String* | [String]} - Cypher query(ies), alias: `settings.query`
  - `settings.opts` {*Object*} - Map of cypher query(ies) parameters, aliases: `settings.parameters`, `settings.params`
  - `settings.resultDataContents` {*[String]*} - Array of contents to return from Neo4j, like: 'REST', 'row', 'graph'. Default: `['REST']`
- - `settings.reactive` {*Boolean*} - Reactive nodes updates on Neo4jCursor.fetch(). Default: `false`. Alias: `settings.reactiveNodes`
+ - `settings.reactive` {*Boolean*} - Reactive nodes will be updated before returning from [`Neo4jCursor`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jCursor-Class). Default: `false`. Alias: `settings.reactiveNodes`
  - `opts` {*Object*} - Map of cypher query(ies) parameters
  - Returns {*Neo4jTransaction*}
 ```coffee
@@ -70,7 +70,7 @@ t.execute(["Query 4", "Query 5"]).commit()
 
 ##### `current()`
 *Get current data in Neo4j Transaction.*
- - Returns {*[Neo4jCursor]*} - Array of Neo4jCursor(s), or empty array if no nodes was returned during Transaction
+ - Returns {*[Neo4jCursor]*} - Array of [`Neo4jCursor`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jCursor-Class)(s), or empty array if no nodes was returned during Transaction
 ```coffee
 t = db.transaction "CREATE (n {data})", data: uuid: 789
 cursors = t.current()
@@ -80,7 +80,7 @@ cursors = t.current()
 
 ##### `last()`
 *Get last received data in Neo4j Transaction.*
- - Returns {*Neo4jCursor* | *null*} - Neo4jCursor, or null if no nodes was returned during Transaction
+ - Returns {*Neo4jCursor* | *null*} - [`Neo4jCursor`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jCursor-Class), or null if no nodes was returned during Transaction
 ```coffee
 t = db.transaction "CREATE (n {data})", data: uuid: 789
 cursor = t.last()
