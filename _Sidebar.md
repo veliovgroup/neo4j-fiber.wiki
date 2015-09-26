@@ -1,136 +1,136 @@
-[Neo4jDB](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class):
- └─[`propertyKeys()`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#propertykeys)
+######[Neo4jDB](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class):
+ ⋅ [`propertyKeys()`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#propertykeys)
 
- └─[`labels()`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#labels)
+ ⋅ [`labels()`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#labels)
 
- └─[`relationshipTypes()`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#relationshiptypes)
+ ⋅ [`relationshipTypes()`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#relationshiptypes)
 
- └─[`version()`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#version)
+ ⋅ [`version()`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#version)
 
- └─[`graph(cypher, [opts, callback])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#graphsettings-opts-callback)
+ ⋅ [`graph(cypher, [opts, callback])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#graphsettings-opts-callback)
 
- └─[`queryOne(cypher, [opts])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#queryonecypher-opts)
+ ⋅ [`queryOne(cypher, [opts])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#queryonecypher-opts)
 
- └─[`querySync(cypher, [opts])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#querysynccypher-opts)
+ ⋅ [`querySync(cypher, [opts])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#querysynccypher-opts)
 
- └─[`queryAsync(cypher, [opts, callback])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#queryasynccypher-opts-callback)
+ ⋅ [`queryAsync(cypher, [opts, callback])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#queryasynccypher-opts-callback)
 
- └─[`query(cypher, [opts, callback])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#querysettings-opts-callback)
+ ⋅ [`query(cypher, [opts, callback])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#querysettings-opts-callback)
 
- └─[`cypher(cypher, [opts, callback])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#cyphercypher-opts-callback)
+ ⋅ [`cypher(cypher, [opts, callback])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#cyphercypher-opts-callback)
 
- └─[`batch(tasks, [settings, callback])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#batchtasks-settings-callback)
+ ⋅ [`batch(tasks, [settings, callback])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#batchtasks-settings-callback)
 
- └─[`transaction([settings, opts])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#transactionsettings-opts)
+ ⋅ [`transaction([settings, opts])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#transactionsettings-opts)
 
- └─[`nodes([id, reactive])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#nodesid-reactive)
+ ⋅ [`nodes([id, reactive])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#nodesid-reactive)
 
- └─[`relationship.create(from, to, type, [properties])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#relationshipcreatefrom-to-type-properties)
+ ⋅ [`relationship.create(from, to, type, [properties])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#relationshipcreatefrom-to-type-properties)
 
- └─[`relationship.get(id, [reactive])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#relationshipgetid-reactive)
+ ⋅ [`relationship.get(id, [reactive])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#relationshipgetid-reactive)
 
- └─[`constraint.create(label, keys, [type])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#constraintcreatelabel-keys-type)
+ ⋅ [`constraint.create(label, keys, [type])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#constraintcreatelabel-keys-type)
 
- └─[`constraint.drop(label, key, [type])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#constraintdroplabel-key-type)
+ ⋅ [`constraint.drop(label, key, [type])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#constraintdroplabel-key-type)
 
- └─[`constraint.get([label, key, type])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#constraintgetlabel-key-type)
+ ⋅ [`constraint.get([label, key, type])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#constraintgetlabel-key-type)
 
- └─[`index.create(label, keys)`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#indexcreatelabel-keys)
+ ⋅ [`index.create(label, keys)`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#indexcreatelabel-keys)
 
- └─[`index.get([label])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#indexgetlabel)
+ ⋅ [`index.get([label])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#indexgetlabel)
 
- └─[`index.drop(label, key)`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#indexdroplabel-key)
+ ⋅ [`index.drop(label, key)`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jDB-Class#indexdroplabel-key)
 
 
-[Neo4jNode](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class):
- └─[`get()`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class#get)
+##### [Neo4jNode](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class):
+ ⋅ [`get()`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class#get)
 
- └─[`delete()`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class#delete)
+ ⋅ [`delete()`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class#delete)
 
- └─[`update([force])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class#updateforce)
+ ⋅ [`update([force])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class#updateforce)
 
- └─[`degree([direction, types])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class#degreedirection-types)
+ ⋅ [`degree([direction, types])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class#degreedirection-types)
 
- └─[`to(to, type, [properties])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class#toto-type-properties)
+ ⋅ [`to(to, type, [properties])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class#toto-type-properties)
 
- └─[`from(from, type, [properties])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class#fromfrom-type-properties)
+ ⋅ [`from(from, type, [properties])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class#fromfrom-type-properties)
 
- └─[`path(to, type, [settings])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class#pathto-type-settings)
+ ⋅ [`path(to, type, [settings])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class#pathto-type-settings)
 
- └─[`relationships([direction, types, reactive])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class#relationshipsdirection-types-reactive)
- 
- └─[`property(name, [value])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class#propertyname-value)
+ ⋅ [`relationships([direction, types, reactive])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class#relationshipsdirection-types-reactive)
 
- └─[`properties.get([name])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class#propertiesgetname)
+ ⋅ [`property(name, [value])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class#propertyname-value)
 
- └─[`properties.set(name, [value])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class#propertiessetname-value)
+ ⋅ [`properties.get([name])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class#propertiesgetname)
 
- └─[`properties.delete([names])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class#propertiesdeletenames)
+ ⋅ [`properties.set(name, [value])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class#propertiessetname-value)
 
- └─[`properties.update(nameValue)`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class#propertiesupdatenamevalue)
+ ⋅ [`properties.delete([names])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class#propertiesdeletenames)
 
- └─[`label([labels])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class#labellabels)
+ ⋅ [`properties.update(nameValue)`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class#propertiesupdatenamevalue)
 
- └─[`labels.set(labels)`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class#labelssetlabels)
+ ⋅ [`label([labels])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class#labellabels)
 
- └─[`labels.replace(labels)`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class#labelsreplacelabels)
+ ⋅ [`labels.set(labels)`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class#labelssetlabels)
 
- └─[`labels.delete(labels)`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class#labelsdeletelabels)
+ ⋅ [`labels.replace(labels)`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class#labelsreplacelabels)
 
- └─[`index.create(label, key, [type])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class#indexcreatelabel-key-type)
+ ⋅ [`labels.delete(labels)`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class#labelsdeletelabels)
 
- └─[`index.get(label, key, [type])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class#indexgetlabel-key-type)
+ ⋅ [`index.create(label, key, [type])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class#indexcreatelabel-key-type)
 
- └─[`index.drop(label, key, [type])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class#indexdroplabel-key-type)
+ ⋅ [`index.get(label, key, [type])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class#indexgetlabel-key-type)
 
+ ⋅ [`index.drop(label, key, [type])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jNode-Class#indexdroplabel-key-type)
 
-[Neo4jRelationship](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jRelationship-Class):
- └─[`get()`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jRelationship-Class#get)
 
- └─[`delete()`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jRelationship-Class#delete)
+##### [Neo4jRelationship](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jRelationship-Class):
+ ⋅ [`get()`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jRelationship-Class#get)
 
- └─[`property(name, [value])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jRelationship-Class#propertyname-value)
+ ⋅ [`delete()`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jRelationship-Class#delete)
 
- └─[`properties.get([name])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jRelationship-Class#propertiesgetname)
+ ⋅ [`property(name, [value])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jRelationship-Class#propertyname-value)
 
- └─[`properties.set(name, [value])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jRelationship-Class#propertiessetname-value)
+ ⋅ [`properties.get([name])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jRelationship-Class#propertiesgetname)
 
- └─[`properties.delete([names])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jRelationship-Class#propertiesdeletenames)
+ ⋅ [`properties.set(name, [value])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jRelationship-Class#propertiessetname-value)
 
- └─[`properties.update(nameValue)`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jRelationship-Class#propertiesupdatenamevalue)
+ ⋅ [`properties.delete([names])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jRelationship-Class#propertiesdeletenames)
 
- └─[`index.create(label, key, [type])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jRelationship-Class#indexcreatelabel-key-type)
+ ⋅ [`properties.update(nameValue)`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jRelationship-Class#propertiesupdatenamevalue)
 
- └─[`index.get(label, key, [type])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jRelationship-Class#indexgetlabel-key-type)
+ ⋅ [`index.create(label, key, [type])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jRelationship-Class#indexcreatelabel-key-type)
 
- └─[`index.drop(label, key, [type])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jRelationship-Class#indexdroplabel-key-type)
+ ⋅ [`index.get(label, key, [type])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jRelationship-Class#indexgetlabel-key-type)
 
+ ⋅ [`index.drop(label, key, [type])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jRelationship-Class#indexdroplabel-key-type)
 
-[Neo4jTransaction](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jTransaction-Class):
- └─[`commit([cypher, opts, callback])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jTransaction-Class#commitsettings-opts-callback)
 
- └─[`execute(cypher, [opts])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jTransaction-Class#executesettings-opts)
+##### [Neo4jTransaction](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jTransaction-Class):
+ ⋅ [`commit([cypher, opts, callback])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jTransaction-Class#commitsettings-opts-callback)
 
- └─[`rollback()`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jTransaction-Class#rollback)
+ ⋅ [`execute(cypher, [opts])`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jTransaction-Class#executesettings-opts)
 
- └─[`resetTimeout()`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jTransaction-Class#resettimeout)
+ ⋅ [`rollback()`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jTransaction-Class#rollback)
 
- └─[`current()`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jTransaction-Class#current)
+ ⋅ [`resetTimeout()`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jTransaction-Class#resettimeout)
 
- └─[`last()`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jTransaction-Class#last)
+ ⋅ [`current()`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jTransaction-Class#current)
 
+ ⋅ [`last()`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jTransaction-Class#last)
 
-[Neo4jCursor](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jCursor-Class):
- └─[`fetch()`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jCursor-Class#fetch)
 
- └─[`first()`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jCursor-Class#first)
+##### [Neo4jCursor](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jCursor-Class):
+ ⋅ [`fetch()`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jCursor-Class#fetch)
 
- └─[`current()`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jCursor-Class#current)
+ ⋅ [`first()`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jCursor-Class#first)
 
- └─[`next()`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jCursor-Class#next)
+ ⋅ [`current()`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jCursor-Class#current)
 
- └─[`previous()`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jCursor-Class#previous)
+ ⋅ [`next()`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jCursor-Class#next)
 
- └─[`each(callback)`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jCursor-Class#eachcallback)
+ ⋅ [`previous()`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jCursor-Class#previous)
 
- └─[`forEach(callback)`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jCursor-Class#foreachcallback)
+ ⋅ [`each(callback)`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jCursor-Class#eachcallback)
+
+ ⋅ [`forEach(callback)`](https://github.com/VeliovGroup/neo4j-fiber/wiki/Neo4jCursor-Class#foreachcallback)
